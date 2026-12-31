@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Watch the ReelForge teaser, guided demo, explainer and three sample animations.">
+<title>ReelForge films</title>
+<link rel="icon" href="icon.svg">
+<style>
+:root{color-scheme:dark;--paper:#f2f2f0;--wall:#161616;--soft:#b3b3ae;--line:#383838;--mark:#ffd21f}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1300px;padding:0 clamp(16px,4vw,60px) 36px;background:var(--wall);color:var(--paper);font:16px/1.45 "Helvetica Neue",Arial,sans-serif}
+header,nav,.tools,.logo,.formats{display:flex;align-items:center;gap:22px}
+header{justify-content:space-between;padding:20px 0 24px}
+.logo{font-weight:650;font-size:23px;letter-spacing:-.045em;gap:10px}
+.logo img{border:1px solid var(--line);border-radius:5px}
+a{color:inherit;text-decoration:none}
+nav,.tools{font-size:15px}
+nav a:last-child{background:var(--mark);color:var(--wall);font-weight:600;padding:10px 16px;border-radius:5px}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--mark);outline-offset:4px}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,27%);gap:3%}
+video{display:block;background:#080808;aspect-ratio:16/9;width:100%;max-height:68svh;object-fit:contain}
+h1{font-size:clamp(28px,3.4vw,50px);line-height:1.08;letter-spacing:-.05em;margin:24px 0 10px}
+p{color:var(--soft);margin:0 0 22px;max-width:58ch;font-size:17px}
+.tools{padding-top:16px;border-top:1px solid var(--line);flex-wrap:wrap;gap:12px 22px}
+.formats{margin-right:auto;gap:6px}
+button{font:inherit;border:1px solid var(--line);border-radius:4px;background:transparent;color:inherit;cursor:pointer;padding:8px 12px}
+button[aria-pressed=true]{background:var(--paper);color:var(--wall)}
+h2{font-size:16px;margin:0 0 9px;letter-spacing:-.02em}
+aside section+section{margin-top:24px}
+.choice{display:grid;grid-template-columns:39% 1fr;align-items:center;gap:14px;padding:10px 0;border-top:1px solid var(--line);font-weight:600}
+.choice img{width:100%;aspect-ratio:16/9;object-fit:cover;background:black;border-radius:3px}
+.choice small{display:block;color:var(--soft);font-weight:400;font-size:14px;margin-top:3px;font-variant-numeric:tabular-nums}
+.choice[aria-current=true] img{outline:2px solid var(--mark);outline-offset:2px}
+.choice[aria-current=true] span{color:var(--mark)}
+[hidden]{display:none}
+@media(max-width:820px){main{display:block}aside{margin-top:36px;display:grid;grid-template-columns:1fr 1fr;gap:22px}aside section+section{margin-top:0}video.portrait{aspect-ratio:9/13}}
+@media(max-width:570px){aside{display:block}aside section+section{margin-top:24px}nav{gap:14px}nav a:last-child{padding:8px 10px}.logo{font-size:19px;gap:6px}.formats{width:100%}header{padding:14px 0 20px}.choice{grid-template-columns:112px 1fr}p{font-size:16px}}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="https://github.com/airdrophunterph/reelforge"><img src="icon.svg" width="32" height="32" alt="">ReelForge</a>
+<nav aria-label="Get started"><a href="https://github.com/airdrophunterph/reelforge#install">Guide</a><a href="https://github.com/airdrophunterph/reelforge/releases">Download</a></nav>
+</header>
+<main>
+<article>
+<video id="movie" preload="metadata" controls playsinline aria-labelledby="title" poster="teaser.jpg"></video>
+<noscript><a href="teaser-16x9.mp4">Play teaser</a> · <a href="demo-16x9.mp4">Play demo</a> · <a href="explainer-16x9.mp4">Play explainer</a></noscript>
+<h1 id="title" aria-live="polite">ReelForge teaser</h1>
+<p id="summary"></p>
+<div class="tools">
+<div class="formats" role="group" aria-label="Video shape">
+<button data-size="16x9">16:9</button><button data-size="9x16">9:16</button><button data-size="4x5">4:5</button>
+</div>
+<a id="download" download>Save MP4 ↓</a>
+<a id="subtitles" download>Captions (.srt) ↓</a>
+</div>
+</article>
+<aside aria-label="Video library"><section id="tours"><h2>Explore ReelForge</h2></section><section id="films"><h2>Made with ReelForge</h2></section></aside>
+</main>
+<script>
+const videos = [
+ ['teaser','Teaser','0:27','See how a single sentence becomes a narrated animation.'],
+ ['demo','Guided demo','0:47','Follow the Mac workflow from typing a topic to choosing a voice, editing a shot and exporting a film.'],
+ ['explainer','How it works','1:27','Go behind the scenes as ReelForge plans the story, records the narration and checks each animation.'],
+ ['linework','2D linework','0:13','A rising curve turns into a branching tree in this study of growth.'],
+ ['space','3D animation','0:10','A tour of the solar system cuts to a neon street in two animated styles.'],
+ ['hachiko','Hachikō','0:17','A dog returns to Shibuya Station to wait for his friend.']
+];
+const el = id => document.getElementById(id);
+const movie = el('movie'), formats = document.querySelector('.formats');
+let current, size = '16x9';
+for (const [i,[id,label,time]] of videos.entries()){
+ const a = document.createElement('a');
+ a.href = '#'+id;
+ a.className = 'choice';
+ a.innerHTML = '<img alt="" src="'+id+'.jpg"><span>'+label+'<small>'+time+'</small></span>';
+ el(i<3?'tours':'films').append(a);
+}
+function show(resize=false){
+ const i = Math.max(0,videos.findIndex(v=>v[0]===location.hash.slice(1)));
+ const [id,label,time,description] = videos[i];
+ const resume = resize && !movie.paused, pos = resize ? movie.currentTime : 0;
+ const filename = id+(i<3?'-'+size:'')+'.mp4';
+ current = id;
+ movie.pause();
+ movie.replaceChildren();
+ movie.poster = id+'.jpg';
+ movie.classList.toggle('portrait',i>=3||size!=='16x9');
+ if (i<3) {
+   const track=document.createElement('track');
+   track.kind='captions';track.label='English';track.srclang='en';track.src=id+'.vtt';
+   movie.append(track);
+ }
+ movie.src=filename;
+ movie.onloadedmetadata=()=>{if(pos) movie.currentTime=pos};
+ if(resume) movie.play().catch(()=>{});
+ el('download').href=filename;
+ el('subtitles').hidden = formats.hidden = i>=3;
+ el('subtitles').href=id+'.srt';
+ el('title').textContent = id==='teaser'?'ReelForge teaser':label;
+ document.title=label+' · ReelForge';
+ el('summary').textContent=description;
+ for(const a of document.querySelectorAll('.choice'))a.setAttribute('aria-current',a.hash==='#'+id);
+ for(const b of formats.children)b.setAttribute('aria-pressed',b.dataset.size===size);
+}
+for(const b of formats.children)b.onclick=()=>{if(size!==b.dataset.size){size=b.dataset.size;show(true)}};
+window.addEventListener('hashchange',()=>{show();window.scrollTo(0,0)});
+show();
+</script>
+</body>
+</html>

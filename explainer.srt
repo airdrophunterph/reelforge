@@ -1,0 +1,219 @@
+1
+00:00:00,800 --> 00:00:02,368
+A short video sounds simple.
+
+2
+00:00:02,368 --> 00:00:03,937
+Then you need a script,
+
+3
+00:00:03,937 --> 00:00:04,878
+a voice, animation,
+
+4
+00:00:04,878 --> 00:00:05,819
+and an editor.
+
+5
+00:00:06,069 --> 00:00:06,701
+Four tools.
+
+6
+00:00:06,701 --> 00:00:07,650
+Hours of work.
+
+7
+00:00:07,650 --> 00:00:08,914
+And your files scattered
+
+8
+00:00:08,914 --> 00:00:10,179
+across all of them.
+
+9
+00:00:10,679 --> 00:00:12,210
+Reelforge puts the whole job in
+
+10
+00:00:12,210 --> 00:00:13,486
+one app on your Mac.
+
+11
+00:00:13,736 --> 00:00:14,735
+You type an idea.
+
+12
+00:00:14,735 --> 00:00:15,984
+That is the only thing
+
+13
+00:00:15,984 --> 00:00:16,983
+you have to write.
+
+14
+00:00:17,483 --> 00:00:19,452
+An AI writer drafts the script.
+
+15
+00:00:19,452 --> 00:00:21,093
+Then the voice is recorded,
+
+16
+00:00:21,093 --> 00:00:22,734
+one sentence at a time.
+
+17
+00:00:22,984 --> 00:00:24,510
+Next it plans the film:
+
+18
+00:00:24,510 --> 00:00:25,730
+the characters, the colours,
+
+19
+00:00:25,730 --> 00:00:27,561
+and what happens in each scene.
+
+20
+00:00:28,060 --> 00:00:29,969
+Every scene is animated from scratch,
+
+21
+00:00:29,969 --> 00:00:31,559
+in the style you chose.
+
+22
+00:00:31,559 --> 00:00:32,514
+Not a template.
+
+23
+00:00:32,514 --> 00:00:33,786
+Not a stock clip.
+
+24
+00:00:34,036 --> 00:00:35,320
+Each scene is checked
+
+25
+00:00:35,320 --> 00:00:36,604
+in a locked-down browser.
+
+26
+00:00:36,604 --> 00:00:37,888
+If something is wrong,
+
+27
+00:00:37,888 --> 00:00:39,493
+the AI looks at the
+
+28
+00:00:39,493 --> 00:00:40,777
+frames and fixes it.
+
+29
+00:00:41,027 --> 00:00:42,966
+Then ffmpeg joins the scenes,
+
+30
+00:00:42,966 --> 00:00:44,904
+the voice, and the subtitles.
+
+31
+00:00:44,904 --> 00:00:47,618
+Scenes that did not change are reused.
+
+32
+00:00:48,119 --> 00:00:49,496
+You stay in control.
+
+33
+00:00:49,496 --> 00:00:50,529
+Edit the idea,
+
+34
+00:00:50,529 --> 00:00:51,907
+the script, the scenes,
+
+35
+00:00:51,907 --> 00:00:52,940
+and the export,
+
+36
+00:00:52,940 --> 00:00:54,317
+in four simple stages.
+
+37
+00:00:54,567 --> 00:00:55,641
+Pick a vertical,
+
+38
+00:00:55,641 --> 00:00:57,430
+square, portrait, or wide shape,
+
+39
+00:00:57,430 --> 00:00:59,219
+from fifteen to sixty seconds.
+
+40
+00:00:59,719 --> 00:01:01,224
+Everything lives in one
+
+41
+00:01:01,224 --> 00:01:02,729
+folder on your computer.
+
+42
+00:01:02,729 --> 00:01:03,481
+No Docker.
+
+43
+00:01:03,481 --> 00:01:04,234
+No server.
+
+44
+00:01:04,483 --> 00:01:05,841
+Use a free voice that
+
+45
+00:01:05,841 --> 00:01:06,927
+runs on your Mac,
+
+46
+00:01:06,927 --> 00:01:08,556
+or bring your own ElevenLabs key.
+
+47
+00:01:08,806 --> 00:01:10,295
+Write with Claude Code,
+
+48
+00:01:10,295 --> 00:01:12,529
+Codex, Ollama, or an API key.
+
+49
+00:01:13,030 --> 00:01:15,089
+Be patient: a scene takes minutes,
+
+50
+00:01:15,089 --> 00:01:17,492
+because an AI writes and checks it.
+
+51
+00:01:17,492 --> 00:01:18,865
+Our short test film
+
+52
+00:01:18,865 --> 00:01:20,238
+took about fifteen minutes.
+
+53
+00:01:20,838 --> 00:01:21,221
+Reelforge.
+
+54
+00:01:21,221 --> 00:01:22,372
+Type an idea.
+
+55
+00:01:22,372 --> 00:01:23,905
+Get a narrated video.

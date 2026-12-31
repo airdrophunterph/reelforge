@@ -1,0 +1,111 @@
+1
+00:00:01,200 --> 00:00:02,048
+This is Reelforge.
+
+2
+00:00:02,048 --> 00:00:03,179
+You type an idea,
+
+3
+00:00:03,179 --> 00:00:04,592
+and it makes the video.
+
+4
+00:00:05,592 --> 00:00:07,006
+Start with one sentence.
+
+5
+00:00:07,006 --> 00:00:08,067
+Pick a length,
+
+6
+00:00:08,067 --> 00:00:09,834
+a language, and a shape:
+
+7
+00:00:09,834 --> 00:00:11,602
+vertical, square, portrait, or wide.
+
+8
+00:00:12,603 --> 00:00:13,267
+Want control?
+
+9
+00:00:13,267 --> 00:00:14,594
+Edit step by step.
+
+10
+00:00:14,594 --> 00:00:15,922
+The script comes first,
+
+11
+00:00:15,922 --> 00:00:17,581
+one sentence at a time.
+
+12
+00:00:18,581 --> 00:00:20,341
+Every sentence has its own feeling.
+
+13
+00:00:20,341 --> 00:00:21,220
+Change a word,
+
+14
+00:00:21,220 --> 00:00:22,980
+and it saves as you type.
+
+15
+00:00:23,980 --> 00:00:24,806
+Pick a voice,
+
+16
+00:00:24,806 --> 00:00:26,459
+press listen, and set the speed.
+
+17
+00:00:27,459 --> 00:00:28,484
+Next, the scenes.
+
+18
+00:00:28,484 --> 00:00:29,851
+Each sentence gets a
+
+19
+00:00:29,851 --> 00:00:31,218
+scene you can reword,
+
+20
+00:00:31,218 --> 00:00:32,243
+move, or remove.
+
+21
+00:00:33,243 --> 00:00:34,285
+Choose how it looks
+
+22
+00:00:34,285 --> 00:00:35,327
+from the style library.
+
+23
+00:00:36,327 --> 00:00:36,934
+Then export.
+
+24
+00:00:36,934 --> 00:00:38,147
+Your projects and videos
+
+25
+00:00:38,147 --> 00:00:39,361
+stay on this Mac.
+
+26
+00:00:40,361 --> 00:00:40,717
+Reelforge.
+
+27
+00:00:40,717 --> 00:00:41,784
+Type an idea.
+
+28
+00:00:41,784 --> 00:00:42,851
+Get a video.
