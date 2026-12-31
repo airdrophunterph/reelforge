@@ -307,7 +307,7 @@ func (a *App) workerVoice(c *fiber.Ctx) error {
 	if _, err := os.Stat(p); err != nil {
 		return fiber.ErrNotFound
 	}
-	return c.SendFile(p)
+	return a.sendMedia(c, p)
 }
 
 // ---------------------------------------------------------------- the lines of one video

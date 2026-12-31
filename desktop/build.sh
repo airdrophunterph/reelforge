@@ -18,7 +18,7 @@ cat > "$A/Contents/Info.plist" <<P
 <plist version="1.0"><dict>
 <key>CFBundleName</key><string>Reelforge</string><key>CFBundleExecutable</key><string>Reelforge</string>
 <key>CFBundleIdentifier</key><string>${REELFORGE_APP_ID:-app.reelforge.desktop}</string><key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleShortVersionString</key><string>0.1.0</string><key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>0.1.1</string><key>CFBundleVersion</key><string>2</string>
 <key>CFBundleIconFile</key><string>AppIcon</string><key>LSMinimumSystemVersion</key><string>13.0</string><key>NSHighResolutionCapable</key><true/>
 <key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
 <key>CFBundleURLTypes</key><array><dict><key>CFBundleURLName</key><string>Connect to Reelforge on the web</string><key>CFBundleURLSchemes</key><array><string>reelforge</string></array></dict></array>

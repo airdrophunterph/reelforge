@@ -164,7 +164,7 @@ func (a *App) retryJob(c *fiber.Ctx) error {
 // serveFile only serves files under users/<own id>/ so one account can never read another's output.
 func (a *App) serveFile(c *fiber.Ctx) error {
 	rel := filepath.ToSlash(filepath.Clean(c.Params("*")))
-	if strings.Contains(rel, "..") || !strings.HasPrefix(rel, "users/"+uid(c)+"/") {
+	if strings.Contains(rel, "..") || !strings.HasPrefix(rel, "users/"+uid(c)+"/") || !filepath.IsLocal(rel) || strings.Contains(rel, ":") {
 		return fiber.NewError(404, "That file does not exist.")
 	}
 	p := filepath.Join(a.dataDir, rel)
@@ -174,5 +174,5 @@ func (a *App) serveFile(c *fiber.Ctx) error {
 	if c.Query("download") == "1" {
 		c.Attachment(filepath.Base(p))
 	}
-	return c.SendFile(p)
+	return a.sendMedia(c, p)
 }

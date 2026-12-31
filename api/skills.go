@@ -117,5 +117,5 @@ func (a *App) serveSkillPreview(c *fiber.Ctx) error {
 		return c.Redirect("/media/" + url.PathEscape(strings.TrimSuffix(c.Params("id"), ".mp4")) + ".mp4")
 	}
 	c.Set("Cache-Control", "public, max-age="+strconv.Itoa(int(time.Hour.Seconds())))
-	return c.SendFile(p)
+	return a.sendMedia(c, p)
 }
