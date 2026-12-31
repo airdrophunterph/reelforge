@@ -1,0 +1,46 @@
+name: Check a Windows download
+on:
+  workflow_dispatch:
+    inputs:
+      asset:
+        description: Numeric release asset ID from this repository
+        required: true
+      sha256:
+        description: SHA-256 of the release zip
+        required: true
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Fetch and verify the release archive
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ASSET: ${{ inputs.asset }}
+          SHA: ${{ inputs.sha256 }}
+        run: |
+          if ($env:ASSET -notmatch '^[0-9]+$') { throw "Expected a release asset ID" }
+          gh api "repos/$env:GITHUB_REPOSITORY/releases/assets/$env:ASSET" -H "Accept: application/octet-stream" > build.zip
+          if ((Get-FileHash build.zip).Hash -ne $env:SHA) { throw "Checksum mismatch" }
+          Expand-Archive build.zip -DestinationPath "$env:RUNNER_TEMP/App Test"
+      - name: Install FFmpeg
+        run: choco install ffmpeg -y --no-progress
+      - name: Set up and render
+        shell: pwsh
+        run: |
+          $app = "$env:RUNNER_TEMP/App Test/ReelForge"
+          python "$app/setup.py"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python tests/package_smoke.py "$app"

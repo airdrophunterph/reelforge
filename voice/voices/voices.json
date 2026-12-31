@@ -1,0 +1,422 @@
+[
+ {
+  "id": "luz",
+  "name": "Luz",
+  "gender": "female",
+  "age": "adult",
+  "language": "Filipino, Taglish, English",
+  "note": "Warm storyteller",
+  "refs": {
+   "neutral": {
+    "file": "luz-neutral.flac",
+    "text": "Magandang araw sa inyong lahat. Halika, may ikukuwento ako sa inyo ngayon."
+   },
+   "happy": {
+    "file": "luz-happy.flac",
+    "text": "Ay, ang saya-saya ko ngayon! Salamat talaga sa inyong lahat!"
+   },
+   "excited": {
+    "file": "luz-excited.flac",
+    "text": "Grabe, hindi ako makapaniwala! Nanalo tayo! Nanalo talaga tayo!"
+   },
+   "sad": {
+    "file": "luz-sad.flac",
+    "text": "Hindi na siya bumalik. Hinintay ko siya gabi-gabi, pero wala na."
+   },
+   "angry": {
+    "file": "luz-angry.flac",
+    "text": "Ano ba! Ilang beses ko nang sinabi sa iyo, huwag mong gagawin iyan!"
+   },
+   "suspenseful": {
+    "file": "luz-suspenseful.flac",
+    "text": "Tahimik ang buong bahay. Pero may narinig akong yabag, sa likod ng pinto."
+   },
+   "humorous": {
+    "file": "luz-humorous.flac",
+    "text": "Naku, alam mo ba kung ano ang ginawa niya? Natulog sa loob ng ref!"
+   },
+   "whisper": {
+    "file": "luz-whisper.flac",
+    "text": "Halika, lumapit ka. May sasabihin akong sikreto sa iyo."
+   }
+  }
+ },
+ {
+  "id": "tala",
+  "name": "Tala",
+  "gender": "female",
+  "age": "young",
+  "language": "Filipino, Taglish, English",
+  "note": "Bright and playful",
+  "refs": {
+   "neutral": {
+    "file": "tala-neutral.flac",
+    "text": "Magandang araw sa inyong lahat. Halika, may ikukuwento ako sa inyo ngayon."
+   },
+   "happy": {
+    "file": "tala-happy.flac",
+    "text": "Ay, ang saya-saya ko ngayon! Salamat talaga sa inyong lahat!"
+   },
+   "excited": {
+    "file": "tala-excited.flac",
+    "text": "Grabe, hindi ako makapaniwala! Nanalo tayo! Nanalo talaga tayo!"
+   },
+   "sad": {
+    "file": "tala-sad.flac",
+    "text": "Hindi na siya bumalik. Hinintay ko siya gabi-gabi, pero wala na."
+   },
+   "angry": {
+    "file": "tala-angry.flac",
+    "text": "Ano ba! Ilang beses ko nang sinabi sa iyo, huwag mong gagawin iyan!"
+   },
+   "suspenseful": {
+    "file": "tala-suspenseful.flac",
+    "text": "Tahimik ang buong bahay. Pero may narinig akong yabag, sa likod ng pinto."
+   },
+   "humorous": {
+    "file": "tala-humorous.flac",
+    "text": "Naku, alam mo ba kung ano ang ginawa niya? Natulog sa loob ng ref!"
+   },
+   "whisper": {
+    "file": "tala-whisper.flac",
+    "text": "Halika, lumapit ka. May sasabihin akong sikreto sa iyo."
+   }
+  }
+ },
+ {
+  "id": "carmen",
+  "name": "Carmen",
+  "gender": "female",
+  "age": "adult",
+  "language": "Filipino, Taglish, English",
+  "note": "Calm and sure",
+  "refs": {
+   "neutral": {
+    "file": "carmen-neutral.flac",
+    "text": "Magandang araw sa inyong lahat. Halika, may ikukuwento ako sa inyo ngayon."
+   },
+   "happy": {
+    "file": "carmen-happy.flac",
+    "text": "Ay, ang saya-saya ko ngayon! Salamat talaga sa inyong lahat!"
+   },
+   "excited": {
+    "file": "carmen-excited.flac",
+    "text": "Grabe, hindi ako makapaniwala! Nanalo tayo! Nanalo talaga tayo!"
+   },
+   "sad": {
+    "file": "carmen-sad.flac",
+    "text": "Hindi na siya bumalik. Hinintay ko siya gabi-gabi, pero wala na."
+   },
+   "angry": {
+    "file": "carmen-angry.flac",
+    "text": "Ano ba! Ilang beses ko nang sinabi sa iyo, huwag mong gagawin iyan!"
+   },
+   "suspenseful": {
+    "file": "carmen-suspenseful.flac",
+    "text": "Tahimik ang buong bahay. Pero may narinig akong yabag, sa likod ng pinto."
+   },
+   "humorous": {
+    "file": "carmen-humorous.flac",
+    "text": "Naku, alam mo ba kung ano ang ginawa niya? Natulog sa loob ng ref!"
+   },
+   "whisper": {
+    "file": "carmen-whisper.flac",
+    "text": "Halika, lumapit ka. May sasabihin akong sikreto sa iyo."
+   }
+  }
+ },
+ {
+  "id": "ising",
+  "name": "Lola Ising",
+  "gender": "female",
+  "age": "old",
+  "language": "Filipino, Taglish, English",
+  "note": "A grandmother",
+  "refs": {
+   "neutral": {
+    "file": "ising-neutral.flac",
+    "text": "Magandang araw sa inyong lahat. Halika, may ikukuwento ako sa inyo ngayon."
+   },
+   "happy": {
+    "file": "ising-happy.flac",
+    "text": "Ay, ang saya-saya ko ngayon! Salamat talaga sa inyong lahat!"
+   },
+   "excited": {
+    "file": "ising-excited.flac",
+    "text": "Grabe, hindi ako makapaniwala! Nanalo tayo! Nanalo talaga tayo!"
+   },
+   "sad": {
+    "file": "ising-sad.flac",
+    "text": "Hindi na siya bumalik. Hinintay ko siya gabi-gabi, pero wala na."
+   },
+   "angry": {
+    "file": "ising-angry.flac",
+    "text": "Ano ba! Ilang beses ko nang sinabi sa iyo, huwag mong gagawin iyan!"
+   },
+   "suspenseful": {
+    "file": "ising-suspenseful.flac",
+    "text": "Tahimik ang buong bahay. Pero may narinig akong yabag, sa likod ng pinto."
+   },
+   "humorous": {
+    "file": "ising-humorous.flac",
+    "text": "Naku, alam mo ba kung ano ang ginawa niya? Natulog sa loob ng ref!"
+   },
+   "whisper": {
+    "file": "ising-whisper.flac",
+    "text": "Halika, lumapit ka. May sasabihin akong sikreto sa iyo."
+   }
+  }
+ },
+ {
+  "id": "ligaya",
+  "name": "Ligaya",
+  "gender": "female",
+  "age": "adult",
+  "language": "Filipino, Taglish, English",
+  "note": "Low and close",
+  "refs": {
+   "neutral": {
+    "file": "ligaya-neutral.flac",
+    "text": "Magandang araw sa inyong lahat. Halika, may ikukuwento ako sa inyo ngayon."
+   },
+   "happy": {
+    "file": "ligaya-happy.flac",
+    "text": "Ay, ang saya-saya ko ngayon! Salamat talaga sa inyong lahat!"
+   },
+   "excited": {
+    "file": "ligaya-excited.flac",
+    "text": "Grabe, hindi ako makapaniwala! Nanalo tayo! Nanalo talaga tayo!"
+   },
+   "sad": {
+    "file": "ligaya-sad.flac",
+    "text": "Hindi na siya bumalik. Hinintay ko siya gabi-gabi, pero wala na."
+   },
+   "angry": {
+    "file": "ligaya-angry.flac",
+    "text": "Ano ba! Ilang beses ko nang sinabi sa iyo, huwag mong gagawin iyan!"
+   },
+   "suspenseful": {
+    "file": "ligaya-suspenseful.flac",
+    "text": "Tahimik ang buong bahay. Pero may narinig akong yabag, sa likod ng pinto."
+   },
+   "humorous": {
+    "file": "ligaya-humorous.flac",
+    "text": "Naku, alam mo ba kung ano ang ginawa niya? Natulog sa loob ng ref!"
+   },
+   "whisper": {
+    "file": "ligaya-whisper.flac",
+    "text": "Halika, lumapit ka. May sasabihin akong sikreto sa iyo."
+   }
+  }
+ },
+ {
+  "id": "marco",
+  "name": "Marco",
+  "gender": "male",
+  "age": "adult",
+  "language": "Filipino, Taglish, English",
+  "note": "Friendly and easy",
+  "refs": {
+   "neutral": {
+    "file": "marco-neutral.flac",
+    "text": "Magandang araw sa inyong lahat. Halika, may ikukuwento ako sa inyo ngayon."
+   },
+   "happy": {
+    "file": "marco-happy.flac",
+    "text": "Ay, ang saya-saya ko ngayon! Salamat talaga sa inyong lahat!"
+   },
+   "excited": {
+    "file": "marco-excited.flac",
+    "text": "Grabe, hindi ako makapaniwala! Nanalo tayo! Nanalo talaga tayo!"
+   },
+   "sad": {
+    "file": "marco-sad.flac",
+    "text": "Hindi na siya bumalik. Hinintay ko siya gabi-gabi, pero wala na."
+   },
+   "angry": {
+    "file": "marco-angry.flac",
+    "text": "Ano ba! Ilang beses ko nang sinabi sa iyo, huwag mong gagawin iyan!"
+   },
+   "suspenseful": {
+    "file": "marco-suspenseful.flac",
+    "text": "Tahimik ang buong bahay. Pero may narinig akong yabag, sa likod ng pinto."
+   },
+   "humorous": {
+    "file": "marco-humorous.flac",
+    "text": "Naku, alam mo ba kung ano ang ginawa niya? Natulog sa loob ng ref!"
+   },
+   "whisper": {
+    "file": "marco-whisper.flac",
+    "text": "Halika, lumapit ka. May sasabihin akong sikreto sa iyo."
+   }
+  }
+ },
+ {
+  "id": "diego",
+  "name": "Diego",
+  "gender": "male",
+  "age": "adult",
+  "language": "Filipino, Taglish, English",
+  "note": "Deep narrator",
+  "refs": {
+   "neutral": {
+    "file": "diego-neutral.flac",
+    "text": "Magandang araw sa inyong lahat. Halika, may ikukuwento ako sa inyo ngayon."
+   },
+   "happy": {
+    "file": "diego-happy.flac",
+    "text": "Ay, ang saya-saya ko ngayon! Salamat talaga sa inyong lahat!"
+   },
+   "excited": {
+    "file": "diego-excited.flac",
+    "text": "Grabe, hindi ako makapaniwala! Nanalo tayo! Nanalo talaga tayo!"
+   },
+   "sad": {
+    "file": "diego-sad.flac",
+    "text": "Hindi na siya bumalik. Hinintay ko siya gabi-gabi, pero wala na."
+   },
+   "angry": {
+    "file": "diego-angry.flac",
+    "text": "Ano ba! Ilang beses ko nang sinabi sa iyo, huwag mong gagawin iyan!"
+   },
+   "suspenseful": {
+    "file": "diego-suspenseful.flac",
+    "text": "Tahimik ang buong bahay. Pero may narinig akong yabag, sa likod ng pinto."
+   },
+   "humorous": {
+    "file": "diego-humorous.flac",
+    "text": "Naku, alam mo ba kung ano ang ginawa niya? Natulog sa loob ng ref!"
+   },
+   "whisper": {
+    "file": "diego-whisper.flac",
+    "text": "Halika, lumapit ka. May sasabihin akong sikreto sa iyo."
+   }
+  }
+ },
+ {
+  "id": "jun",
+  "name": "Jun",
+  "gender": "male",
+  "age": "young",
+  "language": "Filipino, Taglish, English",
+  "note": "Young and quick",
+  "refs": {
+   "neutral": {
+    "file": "jun-neutral.flac",
+    "text": "Magandang araw sa inyong lahat. Halika, may ikukuwento ako sa inyo ngayon."
+   },
+   "happy": {
+    "file": "jun-happy.flac",
+    "text": "Ay, ang saya-saya ko ngayon! Salamat talaga sa inyong lahat!"
+   },
+   "excited": {
+    "file": "jun-excited.flac",
+    "text": "Grabe, hindi ako makapaniwala! Nanalo tayo! Nanalo talaga tayo!"
+   },
+   "sad": {
+    "file": "jun-sad.flac",
+    "text": "Hindi na siya bumalik. Hinintay ko siya gabi-gabi, pero wala na."
+   },
+   "angry": {
+    "file": "jun-angry.flac",
+    "text": "Ano ba! Ilang beses ko nang sinabi sa iyo, huwag mong gagawin iyan!"
+   },
+   "suspenseful": {
+    "file": "jun-suspenseful.flac",
+    "text": "Tahimik ang buong bahay. Pero may narinig akong yabag, sa likod ng pinto."
+   },
+   "humorous": {
+    "file": "jun-humorous.flac",
+    "text": "Naku, alam mo ba kung ano ang ginawa niya? Natulog sa loob ng ref!"
+   },
+   "whisper": {
+    "file": "jun-whisper.flac",
+    "text": "Halika, lumapit ka. May sasabihin akong sikreto sa iyo."
+   }
+  }
+ },
+ {
+  "id": "ben",
+  "name": "Mang Ben",
+  "gender": "male",
+  "age": "adult",
+  "language": "Filipino, Taglish, English",
+  "note": "Everyday and earthy",
+  "refs": {
+   "neutral": {
+    "file": "ben-neutral.flac",
+    "text": "Magandang araw sa inyong lahat. Halika, may ikukuwento ako sa inyo ngayon."
+   },
+   "happy": {
+    "file": "ben-happy.flac",
+    "text": "Ay, ang saya-saya ko ngayon! Salamat talaga sa inyong lahat!"
+   },
+   "excited": {
+    "file": "ben-excited.flac",
+    "text": "Grabe, hindi ako makapaniwala! Nanalo tayo! Nanalo talaga tayo!"
+   },
+   "sad": {
+    "file": "ben-sad.flac",
+    "text": "Hindi na siya bumalik. Hinintay ko siya gabi-gabi, pero wala na."
+   },
+   "angry": {
+    "file": "ben-angry.flac",
+    "text": "Ano ba! Ilang beses ko nang sinabi sa iyo, huwag mong gagawin iyan!"
+   },
+   "suspenseful": {
+    "file": "ben-suspenseful.flac",
+    "text": "Tahimik ang buong bahay. Pero may narinig akong yabag, sa likod ng pinto."
+   },
+   "humorous": {
+    "file": "ben-humorous.flac",
+    "text": "Naku, alam mo ba kung ano ang ginawa niya? Natulog sa loob ng ref!"
+   },
+   "whisper": {
+    "file": "ben-whisper.flac",
+    "text": "Halika, lumapit ka. May sasabihin akong sikreto sa iyo."
+   }
+  }
+ },
+ {
+  "id": "andoy",
+  "name": "Lolo Andoy",
+  "gender": "male",
+  "age": "old",
+  "language": "Filipino, Taglish, English",
+  "note": "A grandfather",
+  "refs": {
+   "neutral": {
+    "file": "andoy-neutral.flac",
+    "text": "Magandang araw sa inyong lahat. Halika, may ikukuwento ako sa inyo ngayon."
+   },
+   "happy": {
+    "file": "andoy-happy.flac",
+    "text": "Ay, ang saya-saya ko ngayon! Salamat talaga sa inyong lahat!"
+   },
+   "excited": {
+    "file": "andoy-excited.flac",
+    "text": "Grabe, hindi ako makapaniwala! Nanalo tayo! Nanalo talaga tayo!"
+   },
+   "sad": {
+    "file": "andoy-sad.flac",
+    "text": "Hindi na siya bumalik. Hinintay ko siya gabi-gabi, pero wala na."
+   },
+   "angry": {
+    "file": "andoy-angry.flac",
+    "text": "Ano ba! Ilang beses ko nang sinabi sa iyo, huwag mong gagawin iyan!"
+   },
+   "suspenseful": {
+    "file": "andoy-suspenseful.flac",
+    "text": "Tahimik ang buong bahay. Pero may narinig akong yabag, sa likod ng pinto."
+   },
+   "humorous": {
+    "file": "andoy-humorous.flac",
+    "text": "Naku, alam mo ba kung ano ang ginawa niya? Natulog sa loob ng ref!"
+   },
+   "whisper": {
+    "file": "andoy-whisper.flac",
+    "text": "Halika, lumapit ka. May sasabihin akong sikreto sa iyo."
+   }
+  }
+ }
+]

@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+"""Stands in for Claude Code in tests: passes the prompt to the fake AI, so no real plan is used.
+A scene with LIMIT_ONCE in it finds the plan used up the first time, for three seconds."""
+import json, os, sys, tempfile, time, urllib.request
+a = sys.argv; system = a[a.index("--system-prompt") + 1] if "--system-prompt" in a else ""
+prompt = sys.stdin.read(); mine = prompt.split("YOUR SCENE")[-1]
+if "LIMIT_ONCE" in mine and "YOU ANIMATE" in prompt:
+    seen = os.path.join(tempfile.gettempdir(), "rf-limit-" + mine.split("LIMIT_ONCE")[1].split()[0].strip('."'))
+    if not os.path.exists(seen):
+        open(seen, "w").close(); print(json.dumps({"type": "rate_limit_event", "rate_limit_info": {"status": "rejected", "resetsAt": int(time.time()) + 3}}))
+        print(json.dumps({"type": "result", "result": "You've hit your limit", "is_error": True})); sys.exit(1)
+body = {"model": "fixture:latest", "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}], "stream": False}
+r = json.load(urllib.request.urlopen(urllib.request.Request(os.environ["OLLAMA_URL"] + "/api/chat", json.dumps(body).encode(), {"content-type": "application/json"})))
+t = r["message"]["content"]
+for i in range(0, len(t), 400): print(json.dumps({"type": "stream_event", "event": {"delta": {"type": "text_delta", "text": t[i:i + 400]}}}), flush=True)
+print(json.dumps({"type": "result", "result": r["message"]["content"], "is_error": False, "usage": {"input_tokens": 10, "output_tokens": 20}}))

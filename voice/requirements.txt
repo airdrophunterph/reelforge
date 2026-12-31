@@ -1,0 +1,8 @@
+torch==2.8.0
+torchaudio==2.8.0
+omnivoice==0.2.1
+fastapi
+uvicorn
+faster-whisper
+num2words
+psutil
