@@ -1,0 +1,68 @@
+{
+  "darwin-arm64": {
+    "ffmpeg": [
+      "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffmpeg-darwin-arm64.gz",
+      "sha256:8923876afa8db5585022d7860ec7e589af192f441c56793971276d450ed3bbfa"
+    ],
+    "ffprobe": [
+      "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffprobe-darwin-arm64.gz",
+      "sha256:d986a8ec7b030899fe66a8a288ed809a3543338705a3ce178cfb85869c5d80be"
+    ],
+    "codex": [
+      "https://registry.npmjs.org/@openai/codex/-/codex-0.180.0-darwin-arm64.tgz",
+      "sha512-19IG8fNGmwNPqdkP9EusfDJKCP1iexr+WqpgUMSBD5fSstK25p4G+g4w43G1Mlu286PI+nFEDWyA1bjVSTxAJA=="
+    ],
+    "claude": [
+      "https://registry.npmjs.org/@anthropic-ai/claude-code-darwin-arm64/-/claude-code-darwin-arm64-2.1.358.tgz",
+      "sha512-ygAGn2BPSlrr3kACiuPG5P3keIb4MEJaUFVWIdquH2Y+3cTrIwWKCowp1HqBfQi3UUS+q0YCMK0v3LqucM0Q2A=="
+    ],
+    "node": [
+      "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz",
+      "sha256:a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14"
+    ]
+  },
+  "darwin-x64": {
+    "ffmpeg": [
+      "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffmpeg-darwin-x64.gz",
+      "sha256:929b375c1182d956c51f7ac25e0b2b0411fb01f6f407aa15c9758efeb4242106"
+    ],
+    "ffprobe": [
+      "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffprobe-darwin-x64.gz",
+      "sha256:d4da574d6e2e197bd259b47d69cf262df9e312af24ad960444f6d806d3d4c186"
+    ],
+    "codex": [
+      "https://registry.npmjs.org/@openai/codex/-/codex-0.180.0-darwin-x64.tgz",
+      "sha512-ActayWiZ1sOVQCZkZEMFzRB5eEYi8Baiesav+QLZSkwjH8ZTPMRVVM/9mRkHRXv0LYdsjYrEr8okKSPNiqmHCA=="
+    ],
+    "claude": [
+      "https://registry.npmjs.org/@anthropic-ai/claude-code-darwin-x64/-/claude-code-darwin-x64-2.1.358.tgz",
+      "sha512-4+KFh39Rxp5rUTftGUZS4abMb0rtfyhvRVd/6NWoktIBsE+lmfMMVMmGipq1NKS+oUIRRyvpqfkBM54PYA9quw=="
+    ],
+    "node": [
+      "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-x64.tar.gz",
+      "sha256:584e8ea7a28ae61bd74d550c23883026b6febf7c0def35588a0ff62128875272"
+    ]
+  },
+  "win32-x64": {
+    "ffmpeg": [
+      "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffmpeg-win32-x64.gz",
+      "sha256:8883a3dffbd0a16cf4ef95206ea05283f78908dbfb118f73c83f4951dcc06d77"
+    ],
+    "ffprobe": [
+      "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffprobe-win32-x64.gz",
+      "sha256:f309e6223ad89d2fe54bccd420a7709b66fd27540674e92309578ed491a43c8d"
+    ],
+    "codex": [
+      "https://registry.npmjs.org/@openai/codex/-/codex-0.180.0-win32-x64.tgz",
+      "sha512-d2lvL89PG2IqUOoF66EeGOUP9swhXcXDrjcEUqf0oEwa6jUWbGGpi6pnZWugr4UsqsHNcPgMlA5JnHINRH6g0Q=="
+    ],
+    "claude": [
+      "https://registry.npmjs.org/@anthropic-ai/claude-code-win32-x64/-/claude-code-win32-x64-2.1.358.tgz",
+      "sha512-b9yS5gEnQTGbNsu3FIhbqlgQ9g7Yplc9VCZWuOHR2Y4Wc996iZ/u8+3BE8W2IkPGn0+iqnaX/7gQ+NZbL3OHGA=="
+    ],
+    "node": [
+      "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip",
+      "sha256:97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e46561fc"
+    ]
+  }
+}

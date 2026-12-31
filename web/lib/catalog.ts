@@ -39,8 +39,8 @@ export const lookName = (s: Pick<Style, "id" | "name"> | string) => { const id =
 export const lookLine = (s: Style) => LOOKS[s.id]?.[1] ?? s.description;
 
 export const WRITERS: Record<string, { name: string; line: string; needs: "signin" | "key" | "address"; cost: string }> = {
-  claude_cli: { name: "Claude Code", line: "Uses the Claude plan already signed in on this computer.", needs: "signin", cost: "Part of your Claude plan" },
-  codex_cli: { name: "Codex", line: "Uses the ChatGPT plan already signed in on this computer.", needs: "signin", cost: "Part of your ChatGPT plan" },
+  claude_cli: { name: "Claude Code", line: "Use your own Claude Code subscription.", needs: "signin", cost: "Part of your Claude plan" },
+  codex_cli: { name: "Codex", line: "Use Codex with your own ChatGPT plan.", needs: "signin", cost: "Part of your ChatGPT plan" },
   ollama: { name: "Ollama", line: "Runs a free model on this computer. Nothing leaves it.", needs: "address", cost: "Free" },
   anthropic: { name: "Anthropic key", line: "Pay per use with a key from console.anthropic.com.", needs: "key", cost: "Billed by Anthropic" },
   openai: { name: "OpenAI key", line: "Pay per use with a key from platform.openai.com.", needs: "key", cost: "Billed by OpenAI" },

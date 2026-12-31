@@ -412,6 +412,7 @@ func (a *App) computerStatus(c *fiber.Ctx) error {
 		}
 		var owner bool
 		a.db.QueryRow(c.Context(), `SELECT is_owner FROM users WHERE id=$1`, uid(c)).Scan(&owner)
+		out["canSignIn"] = owner && desktopVersion != ""
 		if !owner {
 			cp.Claude, cp.Codex = false, false
 		}

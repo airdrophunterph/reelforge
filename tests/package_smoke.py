@@ -13,6 +13,8 @@ import api
 folder = Path(sys.argv[1]).resolve()
 win = os.name == "nt"
 exe = folder / ("ReelForge.exe" if win else "bin/reelforge")
+if not win and (folder / "Contents/MacOS/reelforge-server").is_file():
+    exe = folder / "Contents/MacOS/reelforge-server"
 assert exe.is_file()
 with tempfile.TemporaryDirectory() as temp:
     api.ROOT = temp

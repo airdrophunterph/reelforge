@@ -48,8 +48,8 @@ export type Connection = {
 };
 export type Defaults = { type?: string; config?: Partial<Config>; audio?: Audio; subtitles?: VideoState["subtitles"]; brand?: VideoState["brand"]; styles?: string[] };
 export type Prefs = { setup?: { step: number; role?: string; done?: boolean }; defaults?: Defaults };
-export type Me = { id: string; email: string; name: string; theme: "light" | "dark" | "system"; prefs: Prefs; hosted: boolean; connected?: boolean };
-export type Computer = { hosted: boolean; connected: boolean; name?: string; caps: { claude: boolean; codex: boolean; kokoro: boolean; filipino?: boolean; omni?: boolean; checker?: boolean; ollama: string[] }; link?: string; current?: string; devices?: { id: string; name: string; seenAt: string | null }[] };
+export type Me = { desktop?: boolean; id: string; email: string; name: string; theme: "light" | "dark" | "system"; prefs: Prefs; hosted: boolean; connected?: boolean };
+export type Computer = { canSignIn?: boolean; hosted: boolean; connected: boolean; name?: string; caps: { claude: boolean; codex: boolean; kokoro: boolean; filipino?: boolean; omni?: boolean; checker?: boolean; ollama: string[] }; link?: string; current?: string; devices?: { id: string; name: string; seenAt: string | null }[] };
 export type Named<T> = { id: string; name: string; data: T };
 export type VoiceList = {
   provider: string; ready: boolean; note?: string; voices: VoiceRow[];

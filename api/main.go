@@ -16,6 +16,7 @@ import (
 	"os"
 	"os/signal"
 	"path/filepath"
+	"runtime"
 	"strconv"
 	"strings"
 	"sync/atomic"
@@ -29,6 +30,7 @@ import (
 )
 
 type App struct {
+	entry     fiber.Handler
 	db        *DB
 	hub       *hub
 	secret    []byte
@@ -69,7 +71,26 @@ func main() {
 		}
 		return
 	}
-	a := newApp(env("DATA_DIR", filepath.Join(home(), "data")))
+	data := filepath.Join(home(), "data")
+	if desktopVersion != "" {
+		root, err := desktopStorage()
+		if err != nil {
+			log.Fatal(err)
+		}
+		if err := prepareDesktop(root, cmd == "--repair"); err != nil {
+			log.Printf("Setup failed (%v). Check your internet connection and free space, then reopen ReelForge to retry.", err)
+			if runtime.GOOS == "windows" && cmd == "" {
+				fmt.Println("Press Enter to close.")
+				fmt.Scanln()
+			}
+			os.Exit(78)
+		}
+		if cmd == "--prepare" || cmd == "--repair" {
+			return
+		}
+		data = filepath.Join(root, "data")
+	}
+	a := newApp(env("DATA_DIR", data))
 	defer a.db.Close()
 	if cmd == "import" {
 		if len(os.Args) < 3 {
@@ -86,9 +107,19 @@ func main() {
 	defer stop()
 	port := env("PORT", "3100")
 	addr := env("LISTEN", "127.0.0.1:"+port)
+	entry := "/"
+	if desktopVersion != "" && !a.hosted && cmd == "" && os.Getenv("REELFORGE_NO_BROWSER") == "" {
+		ticket := env("REELFORGE_TICKET", randToken())
+		os.Unsetenv("REELFORGE_TICKET")
+		var err error
+		entry, err = a.desktopEntry(ticket)
+		if err != nil {
+			log.Fatal(err)
+		}
+	}
 	app := a.server("")
 	if !a.hosted && cmd == "" {
-		launchDesktop(port)
+		app.Hooks().OnListen(func(fiber.ListenData) error { launchDesktop(port, entry); return nil })
 	}
 	workerDone := make(chan struct{})
 	if a.hosted {
@@ -185,6 +216,9 @@ func (a *App) server(far string) *fiber.App {
 	app.Use(guard(!a.hosted && far == ""))
 	api := app.Group("/api")
 	api.Get("/health", a.health)
+	if far == "" && !a.hosted && a.entry != nil {
+		api.Get("/desktop/open", a.entry)
+	}
 	limit := limiter.New(limiter.Config{Max: atoi(env("AUTH_RATE_MAX", "20")), Expiration: time.Minute, LimitReached: func(c *fiber.Ctx) error {
 		return fiber.NewError(429, "Too many tries. Wait a minute, then try again.")
 	}})
@@ -232,6 +266,9 @@ func (a *App) server(far string) *fiber.App {
 	p := api.Group("", who)
 	p.Get("/system/stats", a.systemStats)
 	p.Get("/computer", a.computerStatus)
+	if far == "" && desktopVersion != "" {
+		p.Post("/computer/signin/:provider", a.signInWriter)
+	}
 	p.Get("/me", a.me)
 	p.Patch("/me", a.updateMe)
 	if far == "" {

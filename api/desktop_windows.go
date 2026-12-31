@@ -10,7 +10,7 @@ import (
 )
 
 // The Windows download uses the default browser as its desktop window.
-func launchDesktop(port string) {
+func launchDesktop(port, entry string) {
 	if os.Getenv("REELFORGE_NO_BROWSER") != "" {
 		return
 	}
@@ -30,7 +30,7 @@ func launchDesktop(port string) {
 			if r, err := client.Get(url + "/api/health"); err == nil {
 				r.Body.Close()
 				if r.StatusCode == 200 {
-					exec.Command("rundll32.exe", "url.dll,FileProtocolHandler", url).Run()
+					exec.Command("rundll32.exe", "url.dll,FileProtocolHandler", url+entry).Run()
 					return
 				}
 			}

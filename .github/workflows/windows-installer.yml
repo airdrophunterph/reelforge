@@ -1,0 +1,66 @@
+name: Build and verify Windows installer
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  installer:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: api/go.mod
+          cache-dependency-path: api/go.sum
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile the desktop app
+        shell: bash
+        run: |
+          set -e
+          ./build.sh ui
+          python installer/payload.py
+          cd api
+          CGO_ENABLED=0 go build -buildvcs=false -trimpath -ldflags="-s -w -X main.desktopVersion=0.2.0" -o ../release/v020/ReelForge.exe .
+      - name: Create and install the per-user executable
+        shell: pwsh
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (!(Test-Path $iscc)) { choco install innosetup -y --no-progress }
+          & $iscc /Qp installer/windows.iss
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $exe = Resolve-Path 'release/v020/ReelForge-Windows-x64.exe'
+          $p = Start-Process $exe -ArgumentList '/VERYSILENT','/NORESTART','/SUPPRESSMSGBOXES' -Wait -PassThru
+          if ($p.ExitCode) { exit $p.ExitCode }
+          if (!(Test-Path "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\ReelForge.lnk")) { throw "Shortcut missing" }
+      - name: Test clean setup, repeat launch, local narration and export
+        shell: pwsh
+        run: |
+          $env:REELFORGE_STORAGE = "$env:LOCALAPPDATA\ReelForge"
+          $folder = "$env:LOCALAPPDATA\Programs\ReelForge"
+          $app = "$folder\ReelForge.exe"
+          $python = (Get-Command python).Source
+          $env:Path = "$env:SystemRoot\system32;$env:SystemRoot;$env:SystemRoot\System32\WindowsPowerShell\v1.0"
+          & $app --prepare
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $runtime = "$env:REELFORGE_STORAGE\runtime-0.2.0-amd64"
+          foreach ($tool in @("codex","claude")) {
+            & "$runtime\.venv\Scripts\python.exe" -I "$runtime\installer\bootstrap.py" $tool
+            if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          }
+          $env:Path = "$runtime\bin;$env:Path"
+          & $python tests/package_smoke.py "$folder"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Get-FileHash release/v020/ReelForge-Windows-x64.exe | Format-List
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ReelForge-Windows
+          path: release/v020/ReelForge-Windows-x64.exe
+          if-no-files-found: error
+          compression-level: 0

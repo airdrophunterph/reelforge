@@ -179,10 +179,11 @@ func (a *App) me(c *fiber.Ctx) error {
 func (a *App) account(c *fiber.Ctx) (fiber.Map, error) {
 	var email, name, theme string
 	var prefs json.RawMessage
-	if err := a.db.QueryRow(c.Context(), `SELECT email,name,theme,prefs FROM users WHERE id=$1`, uid(c)).Scan(&email, &name, &theme, &prefs); err != nil {
+	var desktop bool
+	if err := a.db.QueryRow(c.Context(), `SELECT email,name,theme,prefs,password_hash='desktop-only' FROM users WHERE id=$1`, uid(c)).Scan(&email, &name, &theme, &prefs, &desktop); err != nil {
 		return nil, err
 	}
-	return fiber.Map{"id": uid(c), "email": email, "name": name, "theme": theme, "prefs": prefs, "hosted": a.hosted}, nil
+	return fiber.Map{"id": uid(c), "email": email, "name": name, "theme": theme, "prefs": prefs, "hosted": a.hosted, "desktop": desktop}, nil
 }
 
 func (a *App) updateMe(c *fiber.Ctx) error {
