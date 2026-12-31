@@ -13,7 +13,13 @@
 | [![Walk through the editor](media/demo.gif)](https://airdrophunterph.github.io/reelforge/#demo) | [![See how ReelForge draws scenes](media/explainer.gif)](https://airdrophunterph.github.io/reelforge/#explainer) |
 | Follow a project from a sentence through voice selection and export. | See how the AI plans a story, draws scenes and checks the result. |
 
-The clips show an earlier Mac build. Select a preview for full playback, captions and alternate formats. See actual exports in [2D linework](https://airdrophunterph.github.io/reelforge/#linework), [3D animation](https://airdrophunterph.github.io/reelforge/#space) and [the Hachikō short](https://airdrophunterph.github.io/reelforge/#hachiko).
+The clips show an earlier Mac build. Select a preview for full playback, captions and alternate formats.
+
+## Sample videos
+
+| [2D linework · 0:13](https://airdrophunterph.github.io/reelforge/#linework) | [3D animation · 0:10](https://airdrophunterph.github.io/reelforge/#space) | [Hachikō · 0:17](https://airdrophunterph.github.io/reelforge/#hachiko) |
+| --- | --- | --- |
+| [![Watch a line graph grow into a tree](media/linework.gif)](https://airdrophunterph.github.io/reelforge/#linework) | [![Watch planets and a neon street scene](media/space.gif)](https://airdrophunterph.github.io/reelforge/#space) | [![Watch the narrated story of Hachikō](media/hachiko.gif)](https://airdrophunterph.github.io/reelforge/#hachiko) |
 
 ## Install
 
