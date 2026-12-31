@@ -71,7 +71,7 @@ const videos = [
 ];
 const el = id => document.getElementById(id);
 const movie = el('movie'), formats = document.querySelector('.formats');
-let current, size = '16x9';
+let size = '16x9';
 for (const [i,[id,label,time]] of videos.entries()){
  const a = document.createElement('a');
  a.href = '#'+id;
